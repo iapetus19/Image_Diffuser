@@ -1,0 +1,43 @@
+# Python virtual environment
+.venv/
+env/
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Large model files (safetensors, checkpoints) - IGNORE ALL LORA WEIGHTS FOR GITHUB PUSH
+*.safetensors
+*.pt
+*.ckpt
+*.bin
+*.pth
+
+# Data directories
+data/raw_images/
+*data/processed/
+outputs/
+adapters/*.bak
+adapters/*.safetensors  # Block all safetensors in adapters folder for safety
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# IDE specific
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+logs/*
+*.log
